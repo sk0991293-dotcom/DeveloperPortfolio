@@ -1,0 +1,21 @@
+==============================================
+ Name: SUMIT KUMAR | Roll No: 2601010118 | Date: 04-12-2026
+==============================================
+
+--- CPU Information ---
+Model : 12th Gen Intel(R) Core(TM) i5-12450H
+Cores : 12
+
+--- Memory Information ---
+Total Memory : 7.6Gi
+Used Memory  : 528Mi
+
+--- Top 3 Processes by CPU Usage ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24236 15420 ?        Ss   17:41   0:00 /sbin/init
+root         326  0.0  0.0   3904  1560 ?        S    17:41   0:00 /init
+root          88  0.0  0.1  34836 12148 ?        Ss   17:41   0:00 /usr/lib/systemd/systemd-udevd
+
+==============================================
+ Report generated successfully.
+==============================================
