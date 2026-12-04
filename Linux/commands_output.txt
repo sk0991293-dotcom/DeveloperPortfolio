@@ -1,0 +1,57 @@
+=== ls -la ~ ===
+total 92
+drwxr-x--- 11 sumit sumit  4096 Dec  4 17:41 .
+drwxr-xr-x  3 root  root   4096 Oct 31 09:36 ..
+-rw-------  1 sumit sumit 21270 Dec  4 15:13 .bash_history
+-rw-r--r--  1 sumit sumit   220 Oct 31 09:36 .bash_logout
+-rw-r--r--  1 sumit sumit  3771 Oct 31 09:36 .bashrc
+drwxr-x---  4 sumit sumit  4096 Oct 31 09:40 .cache
+drwxr-x---  4 sumit sumit  4096 Oct 31 10:55 .config
+-rw-r--r--  1 sumit sumit    85 Nov 15 03:59 .gitconfig
+-rw-------  1 sumit sumit    20 Nov 20 18:48 .lesshst
+drwx------  3 sumit sumit  4096 Nov 20 07:00 .local
+-rw-rw-r--  1 sumit sumit     0 Dec  4 09:08 .motd_shown
+-rw-r--r--  1 sumit sumit   807 Oct 31 09:36 .profile
+drwx------  2 sumit sumit  4096 Nov 20 18:57 .ssh
+drwxr-xr-x  8 sumit sumit  4096 Dec  4 17:41 DeveloperPortfolio
+drwxr-xr-x  7 sumit sumit  4096 Oct 31 11:11 Downloads
+drwxr-xr-x  2 sumit sumit  4096 Oct 31 11:10 cse103_backups
+drwxr-xr-x  4 sumit sumit  4096 Nov 15 03:43 cse103_lab
+drwxr-xr-x  3 sumit sumit  4096 Dec  4 15:11 developer-portfolio
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1  24236 15420 ?        Ss   17:41   0:00 /sbin/init
+root           2  0.0  0.0   3820  2520 hvc0     Sl+  17:41   0:00 /init
+root           3  0.0  0.0   3680  2216 hvc0     S+   17:41   0:00 init-watcher
+root           8  0.0  0.0   3820  2296 hvc0     Sl+  17:41   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          48  0.0  0.2  50652 17440 ?        S<s  17:41   0:00 /usr/lib/systemd/systemd-journald
+systemd+      80  0.0  0.1  22432 14468 ?        Ss   17:41   0:00 /usr/lib/systemd/systemd-resolved
+root          88  0.0  0.1  34836 12148 ?        Ss   17:41   0:00 /usr/lib/systemd/systemd-udevd
+root         107  0.0  0.0   2888  2012 ?        Ss   17:41   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         114  0.0  0.0   4472  3140 ?        Ss   17:41   0:00 /usr/sbin/cron -f -P
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         475G  249G  227G  53% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  540K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G   80K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G   80K  3.8G   1% /mnt/wslg/doc
+C:\             475G  249G  227G  53% /mnt/c
+D:\             1.0G  767M  258M  75% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           777M   12K  777M   1% /run/user/1000
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       503Mi       7.1Gi       4.1Mi       134Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
