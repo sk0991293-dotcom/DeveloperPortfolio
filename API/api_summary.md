@@ -4,8 +4,8 @@
 A REST API lets two programs communicate over the internet using HTTP requests such as GET and POST. A client asks for a resource through a URL, and the server replies with data, usually in JSON format. It is stateless, meaning each request carries all the information needed to process it.
 
 ## HTTP Status Codes Observed
-- **200 OK**: The request succeeded and the server returned the requested data.
-- **404 Not Found**: The requested resource or URL does not exist on the server.
+- **200 OK**: The request succeeded and the server returned the requested data. Observed when fetching https://api.github.com/users/sk0991293-dotcom.
+- **404 Not Found**: The requested resource does not exist on the server. Observed when fetching a non-existent GitHub username.
 
 ## jq Filter Used
 `jq '{name:.name, repos:.public_repos, followers:.followers, joined:.created_at}'`
