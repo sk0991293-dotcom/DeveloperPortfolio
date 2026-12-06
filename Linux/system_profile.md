@@ -4,13 +4,13 @@
 
 | Component | Specification |
 |-----------|---------------|
-| CPU Model | ... |
-| CPU Cores | ... |
-| Total RAM | ... |
-| Available RAM | ... |
-| Primary Storage | ... GB, SSD |
-| Operating System | ... |
-| Kernel Version | ... |
+| CPU Model | 12th Gen Intel(R)  |
+| CPU Cores | i5-12450H |
+| Total RAM | 7.6Gi |
+| Available RAM | 6.5Gi |
+| Primary Storage | 1 TB (virtual disk), SSD |
+| Operating System | Ubuntu 26.04.1 LTS (WSL2) |
+| Kernel Version | 6.18.58.1-microsoft-standard-WSL2 |
 
 ## Binary Number Representation
 
